@@ -220,6 +220,88 @@
         gap: 16px;
       }
 
+
+      /* Analisis dan insight visualisasi */
+      .insight-section {
+        padding: 64px 0 80px;
+        background: #f3f5f8;
+        border-top: 1px solid var(--line);
+      }
+      .insight-intro {
+        max-width: 760px;
+        color: var(--muted);
+        margin: 8px 0 28px;
+        font-size: 14px;
+      }
+      .insight-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+      .insight-card {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 22px;
+        box-shadow: 0 8px 24px rgba(11, 37, 69, 0.05);
+      }
+      .insight-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        margin-bottom: 14px;
+        border-radius: 8px;
+        background: #e5f5f7;
+        color: var(--teal);
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .insight-card h3 {
+        color: var(--navy);
+        font-size: 16px;
+        line-height: 1.45;
+        margin-bottom: 10px;
+      }
+      .insight-card p {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.75;
+        margin-bottom: 10px;
+      }
+      .insight-card p:last-child {
+        margin-bottom: 0;
+      }
+      .insight-card strong {
+        color: var(--text);
+      }
+      .dashboard-note {
+        margin-top: 18px;
+        padding: 16px 18px;
+        border-left: 4px solid var(--teal);
+        border-radius: 8px;
+        background: #eaf5f7;
+        color: #345064;
+        font-size: 13px;
+      }
+      @media (max-width: 992px) {
+        .insight-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 600px) {
+        .insight-section {
+          padding: 44px 0 56px;
+        }
+        .insight-grid {
+          grid-template-columns: 1fr;
+        }
+        .insight-card {
+          padding: 18px;
+        }
+      }
+
       @media (max-width: 768px) {
         .container {
           width: calc(100% - 32px);
@@ -313,6 +395,7 @@
         <ul class="nav-menu">
           <li><a href="#home" class="active">Beranda</a></li>
           <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#insight">Analisis</a></li>
           <li><a href="#about">Tentang</a></li>
         </ul>
       </div>
@@ -426,7 +509,7 @@
                 <iframe
                   class="tableau-frame"
                   src="https://public.tableau.com/views/ProjekDWFinal2/Dashboard2?:showVizHome=no&:embed=true&:device=desktop"
-                  title="Dashboard 2"
+                  title="Dashboard Analisis Berdasarkan Tingkat Kelas"
                   allowfullscreen
                 >
                 </iframe>
@@ -434,6 +517,170 @@
             </div>
           </div>
           <!-- Bootstrap Tab End -->
+        </div>
+      </section>
+
+
+      <section class="insight-section" id="insight">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>Keterangan dan Analisis Insight</h2>
+              <p class="insight-intro">
+                Bagian ini menjelaskan informasi yang ditampilkan pada sembilan
+                worksheet visualisasi, sehingga pengguna dapat memahami tujuan
+                setiap grafik dan temuan utama dari data peserta didik SMA/MA
+                sederajat periode 2021–2025.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-grid">
+            <article class="insight-card">
+              <span class="insight-number">01</span>
+              <h3>Total Jumlah Peserta Didik</h3>
+              <p>
+                <strong>Keterangan:</strong> Menampilkan akumulasi keseluruhan
+                pencatatan peserta didik SMA/MA sederajat secara nasional
+                selama periode pengamatan.
+              </p>
+              <p>
+                <strong>Insight:</strong> Total akumulasi pada visualisasi
+                mencapai lebih dari 50 juta pencatatan siswa. Angka ini
+                menggambarkan besarnya data yang dianalisis selama beberapa
+                tahun ajaran, bukan jumlah individu unik.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">02</span>
+              <h3>Jumlah Peserta Didik Berdasarkan Provinsi</h3>
+              <p>
+                <strong>Keterangan:</strong> Membandingkan jumlah peserta
+                didik pada setiap provinsi di Indonesia.
+              </p>
+              <p>
+                <strong>Insight:</strong> Jawa Barat memiliki jumlah tertinggi
+                dengan lebih dari 8 juta pencatatan, diikuti Jawa Timur sekitar
+                5,5 juta dan Jawa Tengah sekitar 4,5 juta. Hal ini menunjukkan
+                konsentrasi jumlah peserta didik yang besar di Pulau Jawa.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">03</span>
+              <h3>Jumlah Peserta Didik Berdasarkan Status Sekolah</h3>
+              <p>
+                <strong>Keterangan:</strong> Memperlihatkan perbandingan
+                peserta didik pada sekolah berstatus Negeri dan Swasta.
+              </p>
+              <p>
+                <strong>Insight:</strong> Jumlah peserta didik pada sekolah
+                Negeri sekitar 19,5 juta, lebih tinggi dibandingkan sekolah
+                Swasta yang sekitar 6,9 juta pada akumulasi data yang dianalisis.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">04</span>
+              <h3>Peserta Didik Tingkat X Berdasarkan Provinsi</h3>
+              <p>
+                <strong>Keterangan:</strong> Menampilkan persebaran peserta
+                didik kelas X pada setiap provinsi.
+              </p>
+              <p>
+                <strong>Insight:</strong> Jawa Barat menjadi provinsi dengan
+                jumlah peserta didik kelas X tertinggi, sekitar 2,9 juta.
+                Visualisasi ini membantu melihat sebaran peserta didik pada
+                tingkat awal jenjang SMA/MA.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">05</span>
+              <h3>Peserta Didik Tingkat XI Berdasarkan Provinsi</h3>
+              <p>
+                <strong>Keterangan:</strong> Membandingkan jumlah peserta
+                didik kelas XI antarprovinsi.
+              </p>
+              <p>
+                <strong>Insight:</strong> Jawa Barat kembali menempati posisi
+                tertinggi dengan sekitar 2,72 juta peserta didik. Pola
+                persebarannya selaras dengan distribusi peserta didik kelas X.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">06</span>
+              <h3>Peserta Didik Tingkat XII Berdasarkan Provinsi</h3>
+              <p>
+                <strong>Keterangan:</strong> Menunjukkan persebaran peserta
+                didik kelas XII sebagai tingkat akhir SMA/MA pada setiap provinsi.
+              </p>
+              <p>
+                <strong>Insight:</strong> Jawa Barat memiliki jumlah tertinggi
+                pada kelas XII, yaitu sekitar 2,58 juta peserta didik. Temuan ini
+                memperlihatkan bahwa provinsi tersebut juga mendominasi pada
+                tingkat akhir.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">07</span>
+              <h3>Rata-Rata Pertumbuhan Peserta Didik Berdasarkan Periode</h3>
+              <p>
+                <strong>Keterangan:</strong> Menampilkan tren rata-rata
+                pertumbuhan peserta didik dari satu periode pengamatan ke
+                periode berikutnya.
+              </p>
+              <p>
+                <strong>Insight:</strong> Berdasarkan hasil visualisasi dalam
+                laporan, nilai rata-rata pertumbuhan terlihat stabil pada
+                angka 1,640. Grafik ini dapat digunakan untuk mengamati pola
+                perubahan antarperiode.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">08</span>
+              <h3>Peserta Didik Berdasarkan Status Sekolah di Setiap Provinsi</h3>
+              <p>
+                <strong>Keterangan:</strong> Membandingkan jumlah peserta
+                didik sekolah Negeri dan Swasta secara berdampingan untuk
+                masing-masing provinsi.
+              </p>
+              <p>
+                <strong>Insight:</strong> Visualisasi ini membantu melihat
+                perbedaan distribusi peserta didik menurut status sekolah di
+                setiap wilayah, sekaligus mengidentifikasi provinsi dengan
+                selisih jumlah yang besar.
+              </p>
+            </article>
+
+            <article class="insight-card">
+              <span class="insight-number">09</span>
+              <h3>Persentase Distribusi Peserta Didik Berdasarkan Tingkat Kelas</h3>
+              <p>
+                <strong>Keterangan:</strong> Menampilkan proporsi peserta
+                didik kelas X, XI, dan XII dalam bentuk distribusi 100% pada
+                setiap provinsi.
+              </p>
+              <p>
+                <strong>Insight:</strong> Visualisasi memperlihatkan komposisi
+                peserta didik pada ketiga tingkat kelas. Hasilnya dapat
+                digunakan untuk membandingkan keseimbangan proporsi kelas
+                antarprovinsi.
+              </p>
+            </article>
+          </div>
+
+          <div class="dashboard-note">
+            <strong>Petunjuk penggunaan:</strong> Gunakan filter Provinsi,
+            Tahun Periode, dan Status Sekolah pada dashboard Tableau untuk
+            mempersempit data yang ingin dianalisis. Perubahan filter akan
+            membantu pengguna membandingkan hasil visualisasi berdasarkan
+            pilihan yang digunakan.
+          </div>
         </div>
       </section>
 
